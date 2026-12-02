@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="BemPetCS.css">
+    <style>
+        body{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <audio id="SomCalavo" autoplay>
+        <source src="YTSave.to_YouTube_Media__1N3nZ8O8Fk_Som-de-Cavalo-relinchando-EFEITO-SONORO-DE-CAVALO-RELINCHANDO_008_vbr.mp3" type="audio/mpeg">
+    </audio>
+    <div class="CuboASD">
+    <h1>Don judinios possui cerca de 1 ano e meio de vida, parece pouco mas judinios já viveu relativamente bem mas tirou algumas fotos e deixou vazar na internet, vamos ver em seguida </h1>
+</div>
+
+<button onclick="mostrarImagens()">Mostrar Fotos!</button>
+<br><br>
+<button onclick="pararSom()">Potoco Potoco Potoco</button>
+<br><br>
+<div id="Cavalo" style="display: none;">
+    <br>
+    <div class="caixinhaASD">
+    <img src="aranhaC.jpg" width="200">
+    
+    <h3>tempo de judinios em que atuava como homem-aranha na cidade de Nova Cavalyork</h3>
+    <img src="melhorFotoC.jpg" width="200">
+    <h3>Judiana, sua namorada pediu uma foto e ele como ama ela não poderia deixar de mandar (se não mandasse judiana iria dar um coice em judinios)</h3>
+    <img src="mulherC.jpg" width="200">
+    <br>
+    <h3>Judiana, namorada de judinios, é linda como uma fadala, </h3>
+
+</div>
+<h2>Judinios é um cavalo calmo mas quando soube que sua mulher havia sido montada, ficou potoco da silva e deu nisso</h2>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/fcQgbxWh6d0?si=TBcpmuN0Jc7Wr3Z6&amp;start=78" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+</div>
+
+<a href="BemPet.html"><button>Voltar</button></a>
+
+<script>
+
+function mostrarImagens(){
+
+    let imagens = document.getElementById("Cavalo");
+
+    if(imagens.style.display == "none"){
+
+        imagens.style.display = "block";
+
+    } else {
+        imagens.style.display = "none";
+    }
+
+}
+
+
+function pararSom(){
+
+    let som = document.getElementById("SomCalavo");
+
+    if (som.currentTime > 0) {
+        som.pause();
+    } else {
+        som.play();
+    }
+    som.currentTime = 0;
+
+}
+</script>
+
+
+</body>
+</html>

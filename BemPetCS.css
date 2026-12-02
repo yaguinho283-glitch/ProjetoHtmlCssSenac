@@ -1,36 +1,65 @@
-    body{
-    background-color: antiquewhite;
-    height: 100vh;
-    }
+body {
+  background-color: antiquewhite;
+  height: 100vh;
+}
 
-    .Cubo{
-        background-color: rgb(43, 126, 180);
-        width: 175px;
-        
-        margin: 25px auto;
-        padding: 25px;
-        border: 15px  #6d663c;
-        border-radius: 25px;
-        text-align: center;
-    }
-    .iframe{
-        display: flex;
-        justify-content: center;
+.Cubo {
+  background-color: rgb(43, 126, 180);
+  width: 175px;
 
-    }
+  margin: 25px auto;
+  padding: 25px;
+  border: 15px #6d663c;
+  border-radius: 25px;
+  text-align: center;
+}
+.CuboASD {
+  background-color: rgba(78, 38, 38, 0.733);
+  display: flex;
 
-    .tabelas{
-        display: flex;
-        flex-flow: row;
-    }
+  margin: 25px auto;
+  padding: 25px;
+  border: 15px #6d663c;
+  border-radius: 25px;
+  text-align: center;
+}
+.caixinhaASD {
+  background-color: rgba(78, 38, 38, 0.733);
+  display: flex;
 
-    .animal, .animall, .animalll{
-       width: 200;
-       margin: 25px auto;
-        padding: 25px;
-       border: 15px;
-       
-       background-color: green;
-    }
+  margin: 25px auto;
+  padding: 25px;
+  border: 15px #6d663c;
+  border-radius: 25px;
+  text-align: center;
+}
+.iframe {
+  display: flex;
+  justify-content: center;
+}
 
-    
+.tabelas {
+  display: flex;
+  flex-flow: row;
+}
+
+.animal,
+.animall,
+.animalll {
+  width: 250px;
+  margin: 25px auto;
+  padding: 25px;
+  border: 15px;
+  background-color: rgba(78, 38, 38, 0.733);
+  text-align: center;
+  border-radius: 2rem;
+}
+.caixinha {
+  width: 100px;
+  background-color: blue;
+  border-radius: 2.5rem;
+}
+
+button {
+  border-radius: 2rem;
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="BemPetCS.css">
+    <style>
+        body {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <audio id="SomMiau" autoplay loop>
+        <source src="YTSave.to_Shorts_Media_Epf8fyup9uE_gato-leão-miando_008_vbr.mp3" type="audio/mpeg">
+    </audio>
+
+    <h1>leão</h1>
+
+
+    <button onclick="mostrarImagens()">Mostrar Fotos!</button>
+    <br><br>
+    <button onclick="pararSom()">Mião</button>
+
+<br><br>
+    <div id="Leao" style="display: none;">
+    <br>
+    <div class="caixinhaASD">
+        <img src="ForteL.jpg" width="200">
+        <h3>Shape não é facil mas ele chegou lá</h3>
+    <img src="shapeL.jpg" width="200">
+    <h3>A vida tem seus altos e baixos</h3>
+    <img src="markL.jpg" width="200">
+    <br>
+    <h3>a dispor Leozuckerberg</h3>
+</div>
+</div>
+    
+    
+    
+    <audio id="SomMiauu">
+        <source src="YTSave.to_Shorts_Media_bZPpUDQZKpU_MIAAAAAU-shorts_009_vbr (1).mp3" type="audio/mpeg">
+    </audio>
+    <a href="BemPet.html"><button>Voltar</button></a>
+
+<script>
+
+function mostrarImagens(){
+
+    let imagens = document.getElementById("Leao");
+
+    if(imagens.style.display == "none"){
+
+        imagens.style.display = "block";
+
+    } else {
+        imagens.style.display = "none";
+    }
+
+}
+
+
+function pararSom(){
+
+    let som = document.getElementById("SomMiau");
+    let miau = document.getElementById("SomMiauu");
+
+    if (som.currentTime > 0) {
+        som.pause();
+        
+
+            miau.play();
+    } else {
+        som.play();
+    }
+    som.currentTime = 0;
+
+}
+</script>
+
+
+
+</body>
+</html>
