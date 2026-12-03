@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="BemPetCS.css">
+
+    <style>
+    body {
+            text-align: center;
+        }
+        </style>
+</head>
+<body>
+    <div class="CuboASD">
+    <h1>Tubavalo tem 28 anos seu nome é pediacre, está ficando velho mas sua vida já foi de muita brincadeira e zoação, ele já foi um tubarão completo antes</h1>
+    </div>
+
+
+    <button onclick="mostrarImagens()">Mostrar Fotos!</button>
+    <br><br>
+    <button onclick="pararSom()">Blublu blublu</button>
+
+<br><br>
+    <div id="Tubavalo" style="display: none;">
+    <br>
+    <div class="caixinhaASD">
+    <img src="amigoT.jpg" width="200">
+    <h3>Humanos são amigos e não comida</h3>
+    <img src="ursoT.jpg" width="200">
+    <h3>O pediacre com seu amigo norbit</h3>
+    <img src="sinucaT.jpg" width="200">
+    <h3></h3>
+</div>
+</div>
+    <a href="BemPet.html"><button>Voltar</button></a>
+
+
+
+
+
+
+    <script>
+function mostrarImagens(){
+
+    let imagens = document.getElementById("Tubavalo");
+
+    if(imagens.style.display == "none"){
+
+        imagens.style.display = "block";
+
+    } else {
+        imagens.style.display = "none";
+    }
+
+}
+
+
+function pararSom(){
+
+    let som = document.getElementById("SomBolha");
+
+    if (som.currentTime > 0) {
+        som.pause();
+        
+
+            
+    } else {
+        som.play();
+    }
+    som.currentTime = 0;
+
+}
+</script>
+
+
+
+
+</body>
+</html>

@@ -16,7 +16,6 @@ body {
 .CuboASD {
   background-color: rgba(78, 38, 38, 0.733);
   display: flex;
-
   margin: 25px auto;
   padding: 25px;
   border: 15px solid #6d663c;
@@ -59,7 +58,8 @@ body {
 }
 .caixinha {
   width: 100px;
-  background-color: blue;
+  background-color: rgb(41, 124, 117);
+  
   border-radius: 2.5rem;
 }
 
