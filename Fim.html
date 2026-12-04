@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="BemPetCS.css">
+    <style>
+        h1 {
+            display: flex;
+            justify-self: center;
+            text-align: center;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>Obrigado pelo tempo e esse foi o meu projeto! </h1>
+
+
+    <video id="Thanos" style="display: none;">
+        <source src="YTSave.to_YouTube_Media_nVsS75pKXJ8_THANOS-DANÇANDO-CHROMA-KEY_001_1080p.mp4">
+    </video>
+    <button onclick="kathuga()">Chega</button>
+
+    <button id="Mostrar" style="display: none;" onclick="Fim()">Chega 2, a sequencia</button>
+
+    <audio id="loucoPorVoce">
+        <source src="YTSave.to_YouTube_Media_ePjtnSPFWK8_Chitãozinho-Xororó-Evidências_009_vbr.mp3 " type="audio/mpeg">
+
+    </audio>
+
+<script>
+
+function kathuga() {
+
+    let som = document.getElementById("Thanos");
+    let louco = document.getElementById("loucoPorVoce");
+    let botao = document.getElementById("Mostrar");
+
+    if (som.paused) {
+
+        louco.pause();
+        louco.currentTime = 0;
+
+        som.style.display = "block";
+        som.play();
+
+    } else {
+
+        som.pause();
+        som.style.display = "none";
+
+        louco.play();
+
+        botao.style.display = "block";
+    }
+
+}
+
+
+function Fim() {
+
+    let louco = document.getElementById("loucoPorVoce");
+    let botao = document.getElementById("Mostrar");
+
+    
+    
+    if(louco.paused) {
+        louco.play();
+    } else {
+        louco.pause();
+        louco.currentTime = 0;
+    }
+
+    
+
+}
+
+</script>
+
+</body>
+
+</html>

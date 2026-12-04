@@ -13,6 +13,13 @@
         </style>
 </head>
 <body>
+    <audio id="SomBolha" autoplay>
+        <source src="YTSave.to_YouTube_Media_BWm7cpHv1ZU_Tema-de-suspense-e-terror-Tema-do-filme-Tubarão_006_vbr.mp3" type="audio/mpeg">
+    </audio>
+
+
+
+
     <div class="CuboASD">
     <h1>Tubavalo tem 28 anos seu nome é pediacre, está ficando velho mas sua vida já foi de muita brincadeira e zoação, ele já foi um tubarão completo antes</h1>
     </div>
@@ -37,7 +44,9 @@
     <a href="BemPet.html"><button>Voltar</button></a>
 
 
-
+<audio id="prancha">
+    <source src="YTSave.to_YouTube_Media_8iX_ls_AG1o_ANDOU-NA-PRANCHA-CUIDADO-TUBARÃO-VAI-TE-PEGAR-TUBARÃO-TE-AMO-FALCÃO-TE-AMO-DJ-LK_009_vbr.mp3" type="audio/mpeg">
+</audio>
 
 
 
@@ -60,11 +69,17 @@ function mostrarImagens(){
 function pararSom(){
 
     let som = document.getElementById("SomBolha");
-
+    let prancha = document.getElementById("prancha");
+    let tempo;
+    prancha.currentTime = 0;
     if (som.currentTime > 0) {
         som.pause();
         
-
+prancha.play();
+temporizador = setTimeout(() => {
+        prancha.pause();
+        prancha.currentTime = 0; 
+      }, 6000);
             
     } else {
         som.play();
